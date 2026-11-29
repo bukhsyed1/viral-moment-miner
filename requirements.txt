@@ -1,0 +1,13 @@
+# Viral Moment Miner — free / open-source only, no paid API.
+# Install in a venv: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# ffmpeg + ffprobe must be on PATH (system package, not pip).
+# A CTranslate2 Whisper model (e.g. whisper-small) is downloaded separately — see README.md.
+faster-whisper==1.2.1
+librosa==0.11.0
+numpy==1.26.4
+soundfile==0.13.1
+# PyAV 19 breaks faster-whisper 1.2.1 (av.open metadata_errors TypeError).
+# mine.py decodes via the ffmpeg binary and does not need PyAV, but if
+# anything in your environment imports faster-whisper with a file path,
+# pin av below 19:
+# av<19

@@ -1,0 +1,18 @@
+# Audio, transcripts of the user's songs, and outputs are never committed.
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.flac
+*.ogg
+out/
+viral-moments/
+__pycache__/
+.venv/
+venv/
+*.pyc
+.DS_Store
+# Credentials / keys — this skill needs none; keep it that way.
+*.pem
+*.key
+.env
